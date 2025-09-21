@@ -1,0 +1,809 @@
+
+> remote-control-h5-vue3@0.0.0 dev
+> vite --host 0.0.0.0 --port 5173
+
+
+  VITE v7.1.6  ready in 212 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.3.10:5173/
+  ➜  Network: http://100.119.115.128:5173/
+(!) Failed to run dependency scan. Skipping dependency pre-bundling. Error:   Failed to scan for dependencies from entries:
+  /Users/jiale/code/test2/remote-control-h5-vue3/index.html
+
+  [31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mENOENT: no such file or directory, open '/Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue'[0m [1m[35m[plugin vite:dep-scan][0m
+
+    node_modules/esbuild/lib/main.js:1267:21:
+[37m      1267 │         let result = [32m[37mawait callback({
+           ╵                      [32m^[0m
+
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1246:14)
+    at async htmlTypeOnLoadCallback (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:10619:15)
+    at async requestCallbacks.on-load (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:1267:22)
+    at async handleRequest (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:628:11)
+
+  This error came from the "onLoad" callback registered here:
+
+    node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:10676:12)
+    at handlePlugins (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:10512:23)
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    script:/Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue?id=0:4:22:
+[37m      4 │ import BotCreate from [32m'@/components/BotCreate.vue'[37m
+        ╵                       [32m~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mENOENT: no such file or directory, open '/Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotList.vue'[0m [1m[35m[plugin vite:dep-scan][0m
+
+    node_modules/esbuild/lib/main.js:1267:21:
+[37m      1267 │         let result = [32m[37mawait callback({
+           ╵                      [32m^[0m
+
+    at async open (node:internal/fs/promises:639:25)
+    at async Object.readFile (node:internal/fs/promises:1246:14)
+    at async htmlTypeOnLoadCallback (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:10619:15)
+    at async requestCallbacks.on-load (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:1267:22)
+    at async handleRequest (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:628:11)
+
+  This error came from the "onLoad" callback registered here:
+
+    node_modules/esbuild/lib/main.js:1141:20:
+[37m      1141 │       let promise = [32m[37msetup({
+           ╵                     [32m^[0m
+
+    at setup (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:10676:12)
+    at handlePlugins (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:1141:21)
+    at buildOrContextImpl (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:854:5)
+    at Object.buildOrContext (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:680:5)
+    at /Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:2035:68
+    at new Promise (<anonymous>)
+    at Object.context (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:2035:27)
+    at Object.context (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:1877:58)
+    at prepareEsbuildScanner (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:10512:23)
+
+  The plugin "vite:dep-scan" was triggered by this import
+
+    script:/Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue?id=0:3:20:
+[37m      3 │ import BotList from [32m'@/components/BotList.vue'[37m
+        ╵                     [32m~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+    at failureErrorWithLog (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:1467:15)
+    at /Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:926:25
+    at runOnEndCallbacks (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:1307:45)
+    at buildResponseToResult (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:924:7)
+    at /Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:936:9
+    at new Promise (<anonymous>)
+    at requestCallbacks.on-end (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:935:54)
+    at handleRequest (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:628:17)
+    at handleIncomingPacket (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:653:7)
+    at Socket.readFromStdout (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/esbuild/lib/main.js:581:7)
+3:51:41 PM [vite] (client) Pre-transform error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+3:51:42 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+3:51:42 PM [vite] (client) ✨ new dependencies optimized: vue, vue-router
+5:55:05 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:20:51 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:20:51 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:20:52 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:20:55 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:20:55 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:21:29 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:21:30 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:21:30 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:21:31 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:21:32 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:24:06 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:24:13 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:24:15 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:33:57 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+6:33:58 PM [vite] Internal server error: Failed to resolve import "@/components/BotList.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:3:21
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+     |                       ^
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+  4  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 1)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+11:13:04 PM [vite] (client) page reload src/components/BotList.vue
+11:13:04 PM [vite] (client) Pre-transform error: Failed to resolve import "@/components/BotCreate.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:4:23
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+     |                         ^
+  4  |  
+  5  |  
+11:13:05 PM [vite] (client) ✨ new dependencies optimized: axios
+11:13:05 PM [vite] (client) ✨ optimized dependencies changed. reloading
+11:13:05 PM [vite] (client) Pre-transform error: Failed to resolve import "@/components/BotCreate.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:4:23
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+     |                         ^
+  4  |  
+  5  |  
+11:13:05 PM [vite] Internal server error: Failed to resolve import "@/components/BotCreate.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:4:23
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+     |                         ^
+  4  |  
+  5  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+11:13:05 PM [vite] Internal server error: Failed to resolve import "@/components/BotCreate.vue" from "src/pages/Home.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/pages/Home.vue:4:23
+  1  |  import { ref, computed } from 'vue'
+  2  |  import BotList from '@/components/BotList.vue'
+  3  |  import BotCreate from '@/components/BotCreate.vue'
+     |                         ^
+  4  |  
+  5  |  
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 2)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+11:13:20 PM [vite] (client) page reload src/components/BotCreate.vue
+11:13:32 PM [vite] (client) hmr update /src/pages/Home.vue
+11:20:29 PM [vite] (client) page reload src/main.js
+11:20:30 PM [vite] (client) Pre-transform error: Failed to resolve import "pinia" from "src/store/index.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/store/index.ts:1:28
+  1  |  import { createPinia } from "pinia";
+     |                               ^
+  2  |  const pinia = createPinia();
+  3  |  export default pinia;
+11:20:30 PM [vite] Internal server error: Failed to resolve import "pinia" from "src/store/index.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/store/index.ts:1:28
+  1  |  import { createPinia } from "pinia";
+     |                               ^
+  2  |  const pinia = createPinia();
+  3  |  export default pinia;
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+11:20:30 PM [vite] Internal server error: Failed to resolve import "pinia" from "src/store/index.ts". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/store/index.ts:1:28
+  1  |  import { createPinia } from "pinia";
+     |                               ^
+  2  |  const pinia = createPinia();
+  3  |  export default pinia;
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 0)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+11:21:29 PM [vite] (client) page reload src/main.js
+11:21:29 PM [vite] (client) page reload src/store/index.ts
+11:21:30 PM [vite] (client) ✨ new dependencies optimized: pinia
+11:21:30 PM [vite] (client) ✨ optimized dependencies changed. reloading
+11:25:24 PM [vite] (client) hmr update /src/components/BotList.vue
+11:25:43 PM [vite] (client) hmr update /src/components/BotList.vue
+11:25:43 PM [vite] (client) hmr update /src/components/BotList.vue
+11:30:41 PM [vite] (client) page reload src/router/index.js
+11:30:42 PM [vite] (client) Pre-transform error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+11:30:42 PM [vite] Internal server error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+      at createCompilerError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1364:17)
+      at emitError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2956:5)
+      at Object.onclosetag (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2325:9)
+      at Tokenizer.stateInClosingTagName (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1143:16)
+      at Object.baseParse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2995:13)
+      at Object.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-dom/dist/compiler-dom.cjs.js:907:23)
+      at Object.parse$1 [as parse] (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1801:24)
+      at createDescriptor (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at handleHotUpdate (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:1475:25)
+11:30:42 PM [vite] Internal server error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+      at createCompilerError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1364:17)
+      at emitError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2956:5)
+      at Object.onclosetag (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2325:9)
+      at Tokenizer.stateInClosingTagName (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1143:16)
+      at Object.baseParse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2995:13)
+      at Object.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-dom/dist/compiler-dom.cjs.js:907:23)
+      at Object.parse$1 [as parse] (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1801:24)
+      at createDescriptor (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at handleHotUpdate (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:1475:25)
+11:32:05 PM [vite] (client) hmr update /src/pages/Detail.vue
+11:32:06 PM [vite] Internal server error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+      at createCompilerError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1364:17)
+      at emitError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2956:5)
+      at Object.onclosetag (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2325:9)
+      at Tokenizer.stateInClosingTagName (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1143:16)
+      at Object.baseParse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2995:13)
+      at Object.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-dom/dist/compiler-dom.cjs.js:907:23)
+      at Object.parse$1 [as parse] (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1801:24)
+      at createDescriptor (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at handleHotUpdate (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:1475:25)
+11:32:06 PM [vite] Internal server error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+      at createCompilerError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1364:17)
+      at emitError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2956:5)
+      at Object.onclosetag (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2325:9)
+      at Tokenizer.stateInClosingTagName (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1143:16)
+      at Object.baseParse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2995:13)
+      at Object.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-dom/dist/compiler-dom.cjs.js:907:23)
+      at Object.parse$1 [as parse] (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1801:24)
+      at createDescriptor (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at handleHotUpdate (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:1475:25)
+11:32:16 PM [vite] (client) hmr update /src/components/BotList.vue
+11:32:17 PM [vite] (client) Pre-transform error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+11:32:17 PM [vite] Internal server error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+      at createCompilerError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1364:17)
+      at emitError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2956:5)
+      at Object.onclosetag (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2325:9)
+      at Tokenizer.stateInClosingTagName (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1143:16)
+      at Object.baseParse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2995:13)
+      at Object.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-dom/dist/compiler-dom.cjs.js:907:23)
+      at Object.parse$1 [as parse] (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1801:24)
+      at createDescriptor (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at handleHotUpdate (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:1475:25)
+11:32:17 PM [vite] Internal server error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+      at createCompilerError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1364:17)
+      at emitError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2956:5)
+      at Object.onclosetag (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2325:9)
+      at Tokenizer.stateInClosingTagName (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1143:16)
+      at Object.baseParse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2995:13)
+      at Object.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-dom/dist/compiler-dom.cjs.js:907:23)
+      at Object.parse$1 [as parse] (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1801:24)
+      at createDescriptor (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at handleHotUpdate (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:1475:25)
+11:33:08 PM [vite] (client) hmr update /src/components/BotCreate.vue
+11:33:08 PM [vite] Internal server error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+      at createCompilerError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1364:17)
+      at emitError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2956:5)
+      at Object.onclosetag (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2325:9)
+      at Tokenizer.stateInClosingTagName (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1143:16)
+      at Object.baseParse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2995:13)
+      at Object.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-dom/dist/compiler-dom.cjs.js:907:23)
+      at Object.parse$1 [as parse] (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1801:24)
+      at createDescriptor (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at handleHotUpdate (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:1475:25)
+11:33:08 PM [vite] (client) Pre-transform error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+11:33:08 PM [vite] Internal server error: Invalid end tag.
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:100:1
+  98  |  .err-box { border:1px solid #fde2e2; background:#fff6f6; color:#d93025; padding:8px 10px; border-radius:4px; }
+  99  |  </style>
+  100 |  </template>
+      |   ^
+  101 |  
+  102 |  
+      at createCompilerError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1364:17)
+      at emitError (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2956:5)
+      at Object.onclosetag (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2325:9)
+      at Tokenizer.stateInClosingTagName (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:785:16)
+      at Tokenizer.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:1143:16)
+      at Object.baseParse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-core/dist/compiler-core.cjs.js:2995:13)
+      at Object.parse (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-dom/dist/compiler-dom.cjs.js:907:23)
+      at Object.parse$1 [as parse] (/Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vue/compiler-sfc/dist/compiler-sfc.cjs.js:1801:24)
+      at createDescriptor (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:79:42)
+      at handleHotUpdate (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/@vitejs/plugin-vue/dist/index.js:1475:25)
+11:33:14 PM [vite] (client) hmr update /src/components/BotCreate.vue
+11:33:14 PM [vite] (client) Pre-transform error: Failed to resolve import "yup" from "src/components/BotCreate.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:5:22
+  2  |  import { useBotsStore } from '@/store/bots'
+  3  |  import PairSelector from '@/components/PairSelector.vue'
+  4  |  import * as yup from 'yup'
+     |                        ^
+  5  |  
+  6  |  // 表单数据（简化示例，包含关键字段）
+11:33:14 PM [vite] (client) Pre-transform error: [vue/compiler-sfc] Unexpected token (19:21)
+
+/Users/jiale/code/test2/remote-control-h5-vue3/src/components/PairSelector.vue
+17 |  
+18 |  // 根据关键字筛选（简单包含匹配），支持输入筛选
+19 |  const list = ref<any[]>([])
+   |                       ^
+20 |  const filtered = computed(() => {
+21 |    const k = keyword.value.trim().toUpperCase()
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/PairSelector.vue:19:21
+  17 |  
+  18 |  // 根据关键字筛选（简单包含匹配），支持输入筛选
+  19 |  const list = ref<any[]>([])
+     |         ^
+  20 |  const filtered = computed(() => {
+  21 |    const k = keyword.value.trim().toUpperCase()
+11:33:14 PM [vite] Internal server error: Failed to resolve import "yup" from "src/components/BotCreate.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:5:22
+  2  |  import { useBotsStore } from '@/store/bots'
+  3  |  import PairSelector from '@/components/PairSelector.vue'
+  4  |  import * as yup from 'yup'
+     |                        ^
+  5  |  
+  6  |  // 表单数据（简化示例，包含关键字段）
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+11:33:14 PM [vite] (client) Pre-transform error: [vue/compiler-sfc] Unexpected token (19:21)
+
+/Users/jiale/code/test2/remote-control-h5-vue3/src/components/PairSelector.vue
+17 |  
+18 |  // 根据关键字筛选（简单包含匹配），支持输入筛选
+19 |  const list = ref<any[]>([])
+   |                       ^
+20 |  const filtered = computed(() => {
+21 |    const k = keyword.value.trim().toUpperCase()
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/PairSelector.vue:19:21
+  17 |  
+  18 |  // 根据关键字筛选（简单包含匹配），支持输入筛选
+  19 |  const list = ref<any[]>([])
+     |         ^
+  20 |  const filtered = computed(() => {
+  21 |    const k = keyword.value.trim().toUpperCase()
+11:33:14 PM [vite] Internal server error: Failed to resolve import "yup" from "src/components/BotCreate.vue". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/BotCreate.vue:5:22
+  2  |  import { useBotsStore } from '@/store/bots'
+  3  |  import PairSelector from '@/components/PairSelector.vue'
+  4  |  import * as yup from 'yup'
+     |                        ^
+  5  |  
+  6  |  // 表单数据（简化示例，包含关键字段）
+      at TransformPluginContext._formatLog (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31185:43)
+      at TransformPluginContext.error (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:31182:14)
+      at normalizeUrl (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29665:18)
+      at async file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29723:32
+      at async Promise.all (index 3)
+      at async TransformPluginContext.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:29691:4)
+      at async EnvironmentPluginContainer.transform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:30984:14)
+      at async loadAndTransform (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:26116:26)
+      at async viteTransformMiddleware (file:///Users/jiale/code/test2/remote-control-h5-vue3/node_modules/vite/dist/node/chunks/dep-D5b0Zz6C.js:27187:20)
+11:33:14 PM [vite] (client) Pre-transform error: [vue/compiler-sfc] Unexpected token (19:21)
+
+/Users/jiale/code/test2/remote-control-h5-vue3/src/components/PairSelector.vue
+17 |  
+18 |  // 根据关键字筛选（简单包含匹配），支持输入筛选
+19 |  const list = ref<any[]>([])
+   |                       ^
+20 |  const filtered = computed(() => {
+21 |    const k = keyword.value.trim().toUpperCase()
+  Plugin: vite:vue
+  File: /Users/jiale/code/test2/remote-control-h5-vue3/src/components/PairSelector.vue:19:21
+  17 |  
+  18 |  // 根据关键字筛选（简单包含匹配），支持输入筛选
+  19 |  const list = ref<any[]>([])
+     |         ^
+  20 |  const filtered = computed(() => {
+  21 |    const k = keyword.value.trim().toUpperCase()
+11:33:49 PM [vite] (client) page reload src/router/index.js
+11:33:50 PM [vite] (client) ✨ new dependencies optimized: yup
+11:33:50 PM [vite] (client) ✨ optimized dependencies changed. reloading
+11:35:03 PM [vite] (client) page reload src/main.js
+11:35:05 PM [vite] (client) ✨ new dependencies optimized: vue-i18n, web-vitals, @sentry/vue
+11:35:05 PM [vite] (client) ✨ optimized dependencies changed. reloading
+11:35:08 PM [vite] (client) hmr update /src/pages/Home.vue
+11:35:15 PM [vite] (client) hmr update /src/components/BotCreate.vue
+11:35:20 PM [vite] (client) hmr update /src/components/ui/UiState.vue
+11:35:25 PM [vite] (client) hmr update /src/pages/Detail.vue
+11:35:51 PM [vite] (client) page reload src/sentry.ts
+11:35:56 PM [vite] (client) page reload src/main.js
+11:36:13 PM [vite] (client) page reload src/sentry.ts
+11:36:19 PM [vite] (client) page reload src/perf.ts
+11:37:14 PM [vite] (client) page reload src/i18n.ts
+11:37:14 PM [vite] (client) page reload src/main.js
+11:37:14 PM [vite] (client) page reload src/sentry.ts
+11:37:14 PM [vite] (client) page reload src/perf.ts
+11:51:02 PM [vite] (client) hmr update /src/components/PairSelector.vue
+12:15:01 AM [vite] (client) page reload src/main.js
+12:15:03 AM [vite] (client) ✨ new dependencies optimized: vant
+12:15:03 AM [vite] (client) ✨ optimized dependencies changed. reloading
+12:15:16 AM [vite] (client) hmr update /src/components/BotList.vue, /src/components/BotCreate.vue, /src/components/PairSelector.vue
+12:15:16 AM [vite] (client) hmr update /src/components/BotList.vue, /src/components/BotCreate.vue, /src/components/PairSelector.vue
+12:15:32 AM [vite] (client) hmr update /src/pages/Home.vue
+12:15:51 AM [vite] (client) hmr update /src/components/BotList.vue
+12:16:05 AM [vite] (client) hmr update /src/pages/Detail.vue
+12:16:25 AM [vite] (client) page reload src/main.js
+12:16:25 AM [vite] (client) hmr update /src/components/BotList.vue, /src/components/BotCreate.vue, /src/components/PairSelector.vue
+12:21:16 AM [vite] (client) hmr update /src/components/BotList.vue, /src/components/BotCreate.vue, /src/components/PairSelector.vue
